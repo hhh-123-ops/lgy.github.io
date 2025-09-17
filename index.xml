@@ -1,0 +1,154 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <title>FALCON: Force-Adaptive Humanoid Loco-Manipulation</title>
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <style>
+    body {
+      margin: 0;
+      font-family: Arial, sans-serif;
+      background-color: #1E3A8A; /* 蓝色背景 */
+      color: white;
+      line-height: 1.6;
+    }
+
+    /* 顶部导航栏 */
+    .topbar {
+      padding: 15px 40px;
+      display: flex;
+      justify-content: flex-end;
+      gap: 15px;
+      background: #102a5c;
+      position: sticky;
+      top: 0;
+    }
+    .topbar a {
+      background: white;
+      color: black;
+      padding: 8px 12px;
+      border-radius: 6px;
+      text-decoration: none;
+      font-weight: bold;
+      transition: 0.3s;
+    }
+    .topbar a:hover {
+      background: #f59e0b;
+      color: white;
+    }
+
+    /* 标题区 */
+    .hero {
+      text-align: center;
+      padding: 100px 20px 60px;
+    }
+    .hero h1 {
+      font-size: 3em;
+      margin-bottom: 10px;
+    }
+    .hero h2 {
+      font-weight: normal;
+      font-size: 1.5em;
+      color: #dbeafe;
+    }
+
+    /* 内容区 */
+    .section {
+      background: white;
+      color: black;
+      padding: 60px 20px;
+      text-align: center;
+    }
+    .section h3 {
+      font-size: 1.8em;
+      margin-bottom: 20px;
+    }
+    .section p {
+      max-width: 800px;
+      margin: auto;
+      font-size: 1.1em;
+    }
+
+    /* 视频 */
+    .video-container {
+      margin-top: 30px;
+    }
+    iframe {
+      width: 80%;
+      height: 400px;
+      border: none;
+      border-radius: 10px;
+    }
+
+    /* 作者信息 */
+    .authors {
+      margin-top: 40px;
+    }
+    .authors p {
+      margin: 5px;
+    }
+
+    /* 页脚 */
+    footer {
+      background: #102a5c;
+      text-align: center;
+      padding: 20px;
+      color: #ccc;
+      margin-top: 40px;
+    }
+  </style>
+</head>
+<body>
+
+  <!-- 顶部导航 -->
+  <div class="topbar">
+    <a href="paper.pdf">📄 Paper</a>
+    <a href="https://arxiv.org/">✖ arXiv</a>
+    <a href="https://youtube.com/">📺 Video</a>
+    <a href="https://github.com/your-repo">🐙 Code</a>
+    <a href="https://spectrum.ieee.org/">⚡ IEEE Spectrum</a>
+  </div>
+
+  <!-- 标题区 -->
+  <div class="hero">
+    <h1>FALCON 🦅</h1>
+    <h2>Learning Force-Adaptive Humanoid Loco-Manipulation</h2>
+  </div>
+
+  <!-- 摘要介绍 -->
+  <div class="section">
+    <h3>Abstract</h3>
+    <p>
+      We propose <b>FALCON</b>, a novel framework for humanoid robots that enables 
+      force-adaptive loco-manipulation. Unlike traditional approaches focusing only on 
+      balance and trajectory tracking, FALCON adapts to dynamic external forces, 
+      ensuring stability and efficiency during human-robot collaboration and 
+      contact-rich tasks.
+    </p>
+  </div>
+
+  <!-- 视频展示 -->
+  <div class="section">
+    <h3>Demo Video</h3>
+    <div class="video-container">
+      <iframe src="https://www.youtube.com/embed/VIDEO_ID" allowfullscreen></iframe>
+    </div>
+  </div>
+
+  <!-- 作者信息 -->
+  <div class="section">
+    <h3>Authors</h3>
+    <div class="authors">
+      <p>👤 Author A (University X)</p>
+      <p>👤 Author B (Institute Y)</p>
+      <p>👤 Author C (Company Z)</p>
+    </div>
+  </div>
+
+  <!-- 页脚 -->
+  <footer>
+    © 2025 FALCON Project | Built with GitHub Pages
+  </footer>
+
+</body>
+</html>
